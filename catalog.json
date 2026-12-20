@@ -38,12 +38,12 @@
     {
       "name": "weather",
       "title": "天气预报",
-      "description": "查询配置地点的天气；异常预报作为事件交给对话，不直接发送消息。",
+      "description": "查询配置地点的天气；近期活跃的对话仅在重要天气变化时收到事件，插件不直接发消息。",
       "authors": [
-        "xueyutan"
+        "Violet-0926"
       ],
       "license": "AGPL-3.0-or-later",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "interface": 1,
       "requires_lenbot": ">=0.4.0,<1",
       "category": "生活工具",
@@ -53,14 +53,15 @@
       ],
       "usage": [
         "配置地点、经纬度及巡检时间。",
-        "在要使用的场景启用。"
+        "在目标场景启用，确认 history 权限用于判断近期活跃度。"
       ],
       "install": "git",
-      "repository": "https://github.com/xueyutan/lenbot-plugin-weather.git",
-      "homepage": "https://github.com/xueyutan/lenbot-plugin-weather",
-      "ref": "65dd10cf9bbe4efedd83a437eb62a0e11e2f097e",
+      "repository": "https://github.com/Violet-0926/lenbot-plugin-weather.git",
+      "homepage": "https://github.com/Violet-0926/lenbot-plugin-weather",
+      "ref": "dca02f522b4e419b4736aa9292dda5ff1a7255f3",
       "permissions": [
-        "events"
+        "events",
+        "history"
       ]
     }
   ]
